@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Portfólio Juliana Saraiva</title>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Juliana Saraiva</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Inicial / Sobre mim -->
+    <section id="inicio" class="principal">
+    <div class="principal-texto">
+        <h1>Olá, eu sou <span>Juliana Saraiva</span>.</h1>
+        <p>Em transição para desenvolvedora front-end, apaixonada por transformar ideias em experiências digitais envolventes.</p>
+        <a class="botao" href="#projetos">Ver projetos</a>
+    </div>
+    <div class="principal-foto">
+        <img src="img/Minha Img.jpg" alt="Foto de Juliana Saraiva">
+    </div>
+</section>
+
+    <!-- Seção Projetos -->
+    <section id="projetos" class="sessao">
+        <h2 class="sub-sessao">Projetos</h2>
+        <div class="caixa-projetos">
+            <!-- Card de Projeto -->
+            <div class="card-projeto">
+                <img class="img-projetos" src="img/img-projeto.png" alt="Projeto Menu-Acesso">
+                <div class="info-projeto">
+                    <h3>Menu-Acesso</h3>
+                    <p>Menu de login simples usando HTML e CSS, estilizado por mim.</p>
+                    <a href="https://julianasud.github.io/Projeto--Login/" target="_blank" class="botao">Ver projeto</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="sessao">
+        <h2 class="sub-sessao">Sobre mim</h2>
+        <p>Sou Juliana Saraiva, natural de São Paulo e atualmente residindo em Pelotas. Casada e mãe de um pequeno explorador de 3 anos, encontro inspiração nas pequenas histórias do dia a dia. Em transição de carreira para o desenvolvimento front-end, levo comigo a formação em Técnico de Enfermagem, que aguçou meu olhar atento aos detalhes e minha habilidade de transformar complexidade em cuidado.
+  Apaixonada por criar interfaces digitais intuitivas e envolventes, adoro transformar ideias em experiências visuais que encantam e conectam pessoas. Nos momentos livres, gosto de me perder em boas leituras, maratonar séries e aproveitar cada instante com minha família, buscando sempre equilíbrio entre criatividade e vida pessoal. </p>
+    </section>
+
+    <section id="contato" class="sessao">
+    <h2 class="sub-sessao">Contato</h2>
+    <p>Entre em contato comigo através do e-mail: 
+        <a href="mailto:juh.10.sud@gmail.com">juh.10.sud@gmail.com</a>
+    </p>
+
+    <!-- Caixa de mensagem / formulário -->
+    <form class="form-contato" action="#" method="post">
+        <input type="text" name="nome" placeholder="Seu nome" required>
+        <input type="email" name="email" placeholder="Seu e-mail" required>
+        <textarea name="mensagem" placeholder="Escreva sua mensagem..." rows="5" required></textarea>
+        <button type="submit" class="botao">Enviar mensagem</button>
+    </form>
+</section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2025 Juliana Saraiva. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
